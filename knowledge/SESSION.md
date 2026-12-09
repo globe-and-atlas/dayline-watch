@@ -15,3 +15,7 @@ Local SHA-256: `96a60e772fe9569894a4f599fa004d7d232e4ad9420c577bfaf27b5d3c5ff4cc
 
 S.D.G.: Pebble wearers can see the day's progress in the layout and colors that read most clearly to them.
 Feynman gap: Public PBW hash, physical battery use and the paired phone settings screen remain unverified. Native watch persistence was observed on seven targets.
+
+## Checkpoint Log
+
+- 2026-12-09 06:55 — commit: feat: Dayline source, store media and release records | .gitignore,README.md,execution/capture_native.py,knowledge/DECISIONS.md,knowledge/ERRORS.md
