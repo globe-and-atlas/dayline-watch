@@ -1,0 +1,46 @@
+{
+  "name": "watchface",
+  "author": "Daniel Bally",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  },
+  "pebble": {
+    "displayName": "Dayline",
+    "uuid": "00a4971d-1eee-4578-b5df-89418b2ae44a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "resources": {
+      "media": []
+    },
+    "messageKeys": [
+      "LAYOUT",
+      "DATE",
+      "BACKGROUND",
+      "TEXT",
+      "ELAPSED",
+      "CURRENT",
+      "REMAINING",
+      "INVERT"
+    ]
+  }
+}

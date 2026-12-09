@@ -1,31 +1,21 @@
-# Task: dayline-watch
+---
+generated_by: "OpenAI Codex (gpt-6.2-sol)"
+timestamp: "2026-11-30"
+---
+# Dayline 1.0.0
 
-## Objective
+Execution: Pebble SDK, native display checks, Pebble Developer Dashboard.
+Output: one independent Dayline PBW with its own UUID and public listing.
 
-Define the first real milestone for this `workflow-python` project.
-
-## Context
-
-- Deploy target: `repebble`
-- Runtime: `pebble-native`
-- Loop mode: `data`
-- Knowledge level: `heavy`
-
-## Acceptance Criteria
-
-- [ ] Objective is rewritten from template language into project language
-- [ ] First implementation step is clear
-- [ ] Relevant directive exists in `directives/`
-- [ ] Health check passes for this profile
-
-## Steps
-
-- [ ] Populate README and context
-- [ ] Draft the first workflow directive
-- [ ] Implement the first thin slice
-
-## Progress Log
-
-### YYYY-MM-DD HH:MM — Bootstrap
-- Project scaffold created from `project-template`
-- Next: replace placeholders and define the first real milestone
+- [x] Single Line is the default layout.
+- [x] Four Chapters is selectable.
+- [x] Day Rail is selectable.
+- [x] Each layout represents the 48 half-hour intervals.
+- [x] Settings offer colors for background, text, elapsed time, current interval, and remaining time.
+- [x] The watch restores the saved settings after restart.
+- [x] The date offers Off, YYYY-MM-DD, MM/DD/YYYY, and DD/MM/YYYY.
+- [x] The PBW contains aplite, basalt, chalk, diorite, emery, flint, and gabbro.
+- [x] Native frames fit all three layouts on aplite, basalt, chalk, diorite, emery, flint, and gabbro.
+- [x] A fresh reviewer checks the production artifact.
+- [x] The public listing shows 1.0.0.
+- [ ] The public PBW bytes match the verified build.

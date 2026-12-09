@@ -1,0 +1,18 @@
+{
+  "public_listing": "https://apps.repebble.com/62b87f28d7f04aa48a1f7bef",
+  "version": "1.0.0",
+  "visibility": "Listed",
+  "platforms": [
+    "emery",
+    "gabbro",
+    "aplite",
+    "basalt",
+    "chalk",
+    "diorite",
+    "flint"
+  ],
+  "local_pbw_sha256": "96a60e772fe9569894a4f599fa004d7d232e4ad9420c577bfaf27b5d3c5ff4cc",
+  "public_pbw_url": "https://appstore-api.repebble.com/api/assets/pbw/62b87f28d7f04aa48a1f7bef/1.0.0/1a42fc3c-e3c3-4cb3-b916-747d5ec64d30.pbw",
+  "public_pbw_hash_verified": false,
+  "native_screenshots_uploaded_per_platform": 4
+}

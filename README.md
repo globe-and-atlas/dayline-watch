@@ -1,28 +1,15 @@
-# dayline-watch
+---
+generated_by: "OpenAI Codex (gpt-6.2-sol)"
+timestamp: "2026-11-29T23:42:48-06:00"
+---
+# Dayline
 
-Scaffolded from `project-template` using the `workflow-python` profile.
+Dayline is a native Pebble watchface that shows the day in 48 half-hour intervals. Single Line shows the full day in one row. Four Chapters groups the intervals into six-hour rows. Day Rail shows a vertical timeline and the time until midnight.
 
-## Project Profile
+[Install Dayline from the Pebble App Store](https://apps.repebble.com/62b87f28d7f04aa48a1f7bef)
 
-- `profile`: `workflow-python`
-- `deploy`: `repebble`
-- `runtime`: `pebble-native`
-- `loop_mode`: `data`
-- `knowledge_level`: `heavy`
+The Pebble settings page lets you pick a layout, choose a date format and set the background, text, elapsed, current and upcoming colors. Monochrome watches distinguish intervals by shape and offer an invert switch.
 
-## Workshop Standard
+The bundle contains seven native targets covering original Pebble, Steel, Time, Time Steel, Time Round, Pebble 2, 2 Duo, Time 2 and Round 2.
 
-This project follows the 3-layer architecture:
-
-```text
-directives/     Layer 1 — What to do
-agent           Layer 2 — Decide → Delegate → Verify
-execution/      Layer 3 — Deterministic execution (when this profile uses it)
-```
-
-## Next Steps
-
-1. Fill in the actual project description here.
-2. Update `task.md` with the first real milestone.
-3. Populate `knowledge/context.md`.
-4. Draft the first workflow directive in `directives/`.
+From `watchface/`, run `npm ci` then `pebble build`. The resulting package is `watchface/build/watchface.pbw`. The release gallery and build record are under `release/1.0.0/`.
